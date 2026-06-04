@@ -1,0 +1,12 @@
+artifacts/
+parsers/
+pipelines/
+proxies/
+**/.*
+.*
+*.md
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+Dockerfile
